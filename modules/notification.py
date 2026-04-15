@@ -308,7 +308,6 @@ Thank you for helping protect our environment. Every complaint helps build a cle
 
             sender_email = "aarthi200611@gmail.com"       # 🔴 CHANGE THIS
             app_password = "eqxu qoyi ycce rixx"         # 🔴 CHANGE THIS
-
             subject = notification.get('subject', 'GAIA Notification')
             body = notification.get('body', '')
 

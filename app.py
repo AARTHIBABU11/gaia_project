@@ -229,6 +229,8 @@ if portal == "🏭 Officer Dashboard":
 
             analysis = data['analysis']
             fraud = data['fraud']
+            
+
             score = data['score']
             status = data['status']
             emissions = data['emissions']
@@ -244,9 +246,9 @@ if portal == "🏭 Officer Dashboard":
                 status_class = status['status'].lower()
                 st.markdown(f"""
                 <div class="{status_class}">
-                    <div class="big-score">{score}</div>
-                    <h3 style="text-align:center">{status['icon']} {status['status']}</h3>
-                    <p style="text-align:center">{status['message']}</p>
+                    <div class="big-score" style="color:black">{score}</div>
+                    <h3 style="text-align:center; color:black">{status['icon']} {status['status']}</h3>
+                    <p style="text-align:center; color:black">{status['message']}</p>
                 </div>
                 """, unsafe_allow_html=True)
            

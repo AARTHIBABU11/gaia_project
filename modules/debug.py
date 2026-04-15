@@ -6,7 +6,6 @@ db_path = "data/gaia.db"
 
 if os.path.exists(db_path):
     print(f"✅ Database found at: {db_path}")
-    
     # Connect and check tables
     conn = sqlite3.connect(db_path)
     cursor = conn.cursor()
@@ -37,3 +36,4 @@ if os.path.exists(db_path):
 else:
     print(f"❌ Database not found at: {db_path}")
     print("   Please submit a complaint first to create the database.")
+    
